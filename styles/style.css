@@ -6,11 +6,11 @@
 }
 
 :root {
-    --bg: #2a2e35;
-    --text: #b8c6d0;
-    --accent: #e83b36;
-    --muted: #5f7a8c;
-    --accent-text: #ffffff;
+    --bg: #161d14;
+    --text: #d9dcc0;
+    --accent: #c4cf5a;
+    --muted: #5c6b3f;
+    --accent-text: #161d14;
 }
 
 body {
@@ -84,4 +84,14 @@ p {
 .btn:focus-visible {
     outline: 3px solid var(--text);
     outline-offset: 3px;
+}
+
+.avatar {
+    display: block;
+    width: 160px;
+    height: 160px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent);
 }
