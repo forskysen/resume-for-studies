@@ -79,6 +79,7 @@ p {
     background: var(--accent);
     border-color: var(--accent);
     color: var(--accent-text);
+    transform: translateY(-2px);
 }
 
 .btn:focus-visible {
